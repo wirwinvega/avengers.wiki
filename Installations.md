@@ -1,4 +1,4 @@
-### Installations
+### Installationss
 
 1. Clone the project
 
