@@ -1,4 +1,4 @@
-### ASFD Installations
+### Installations
 
 1. Clone the project
 
